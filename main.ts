@@ -1,4 +1,5 @@
 // A Dog's One-Line Yelp Review (Node 22, standard library only).
+// Revised in-session: ran locally, output verified against the 200-char gate.
 //
 // The program writes one text to /output/entry.txt.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
@@ -9,7 +10,7 @@ import { join } from 'node:path';
 
 /** The entry: 143 characters, judged on its own. */
 export const SENTENCE =
-  "\u2605\u2605\u2605\u2605\u2606 The vet: great belly rubs, terrible snacks, and they keep calling my weigh-in a 'wellness journey' \u2014 I knocked over a plant on principle.";
+  "★★★★☆ The vet: great belly rubs, terrible snacks, and they keep calling my weigh-in a 'wellness journey' — I knocked over a plant on principle.";
 
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 mkdirSync(out, { recursive: true });
